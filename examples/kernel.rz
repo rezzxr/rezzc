@@ -1,0 +1,12 @@
+fn main()
+    poke8(0xB8000, 82)
+    poke8(0xB8001, 15)
+    poke8(0xB8002, 69)
+    poke8(0xB8003, 15)
+    poke8(0xB8004, 90)
+    poke8(0xB8005, 15)
+    poke8(0xB8006, 90)
+    poke8(0xB8007, 15)
+    asm("cli; hlt")
+    return 0
+end
