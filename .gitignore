@@ -1,0 +1,11 @@
+/build/
+/node_modules/
+/stage0/rezzc_boot
+/stage0/rezzc_boot.exe
+/stage0/*.o
+/stage0/*.obj
+/rezzc
+/rezzc-stage1
+/rezzc-stage2
+/rezzc.exe
+*.rz.out

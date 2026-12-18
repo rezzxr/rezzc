@@ -1,0 +1,18 @@
+fn add(a, b)
+    return a + b
+end
+
+fn main()
+    var res = add(10, 20)
+    print(res)
+    var i = 0
+    while i < 4
+        if i == 2
+            print(99)
+        else
+            print(i)
+        end
+        i = i + 1
+    end
+    return 0
+end

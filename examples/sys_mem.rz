@@ -1,0 +1,12 @@
+fn main()
+    var mem = alloc(1024)
+    poke(mem, 42)
+    print(peek(mem))
+    poke8(mem + 8, 65)
+    print(peek8(mem + 8))
+    var x = 7
+    var p = addr(x)
+    poke(p, 123)
+    print(x)
+    return 0
+end
